@@ -8,7 +8,7 @@
     "build": "tsc",
     "start": "node build/index.js",
     "dev": "tsc -w",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "tsc && node --test test/server.test.mjs"
   },
   "keywords": [
     "discord",
@@ -18,10 +18,10 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.2.0",
-    "discord.js": "^14.14.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "discord.js": "^14.29.0",
     "dotenv": "^16.4.7",
-    "zod": "^3.22.4"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^20.11.16",
